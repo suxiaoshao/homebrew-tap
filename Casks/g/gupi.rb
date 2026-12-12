@@ -1,9 +1,9 @@
 cask "gupi" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.1.17"
-  sha256 arm:   "8ae58d54b087f16d5ab418ad8c406f8df2b97a6263825e4bc8334fc275ad48e5",
-         intel: "e0fafae0223fe815ef7dc8e9c98f97aece09471c73553548f6c7fbdb0031b287"
+  version "0.1.18"
+  sha256 arm:   "f7b8b3a883677b302a08f370748b8edf5c354f66a6b02b86114e1a4cd1629f0d",
+         intel: "5b8334df185d7d44dc10a6837924badbdc246aeee93525bd647ce854069a18aa"
 
   url "https://github.com/suxiaoshao/gupi/releases/download/v#{version}/Gupi_#{version}_#{arch}_macos.dmg"
   name "Gupi"
